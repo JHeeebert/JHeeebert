@@ -19,7 +19,6 @@ I help teams move through ambiguity with clearer visibility, better decision flo
 
 - Clarity beats status theater
 - Process should reduce drag, not create it
-- The right signal should reach the right audience at the right time
 - AI should accelerate judgment, not replace it
 
 ---
